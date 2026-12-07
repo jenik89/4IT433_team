@@ -2,6 +2,8 @@
 
 ## Business otázky a zdroje dat
 
+Přehled společných podkladů a pravidel návrhu je v [README Silver guildy](https://github.com/pozd00/4IT433_Silver_Guilda/blob/main/README.md).
+
 Přehled 17 business otázek DPP a přiřazení zdrojů ke každé otázce jsou ve společném podkladu Silver guildy [silver-i-business-otazky-a-zdroje.md](https://github.com/pozd00/4IT433_Silver_Guilda/blob/main/silver-i-business-otazky-a-zdroje.md). Návrh navazuje na [silver-jednotny-model.pdf](https://github.com/pozd00/4IT433_Silver_Guilda/blob/main/silver-jednotny-model.pdf) a definice v [silver-i-slovnik.md](https://github.com/pozd00/4IT433_Silver_Guilda/blob/main/silver-i-slovnik.md).
 
 Pro podrobnější návrh vybíráme část otázky Q02 zaměřenou na dobu do plné úhrady pohledávky. Zdrojem jsou interní data z Fabric SQL uložená v Bronze v prostředí Fabric DEV.
